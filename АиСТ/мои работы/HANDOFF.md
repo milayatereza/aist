@@ -41,4 +41,6 @@ Git: `git clone/push` работает; `gh` GraphQL (`gh repo view`) в это�
 Коммиты: в конце сообщения добавлять пользовательскую атрибуцию, если её задаёт окружение.
 
 ## Журнал
-- 03:35 — разведка завершена, handoff создан. Работы ещё не начаты.
+- 03:35 — разведка завершена, handoff создан.
+- ~04:00 — push в репо работает (git push через https://x-access-token:TOKEN@github.com/milayatereza/aist). ПР1 ГОТОВА: `АиСТ/мои работы/Практическая_работа_№1_ИльяшенкоОИ_251_951.docx`. Генератор: `_tools/lib.py` (хелперы docx: title/h1/h2/para/bullets/table/figure/sources), `_tools/pr1.py` как пример сборки, `_tools/diag1.py` — IDEF0 через matplotlib, ER через graphviz. Проверка: soffice → pdf → pdftoppm. СЛЕДУЮЩАЯ: ПР2 (docx+xlsx).
+- Релизы пока не созданы (сделать «Практические работы» / «Лабораторные работы» после готовности).
