@@ -25,7 +25,7 @@ def metrics(p,edges):
     return dict(A=A,D=D,w=w,q=q,R=R,m=m,E=E,Emax=Emax,Eo=Eo,bridges=bridges,Q=Q,Qmin=Qmin,Qo=Qo,d=d,s=s,Z=Z,Zm=Zm,delta=delta,P=P,Zsum=sum(Z),Psum=sum(P))
 p=10
 GRAPHS={
- "Вариант 2":[(1,2),(1,3),(1,4),(2,5),(2,6),(2,7),(4,8),(4,9),(4,10)],
+ "Вариант 6":[(1,2),(1,3),(1,4),(2,3),(3,4),(2,5),(2,6),(2,7),(4,8),(4,9),(4,10),(7,8)],
  "Звезда":[(1,i) for i in range(2,11)],
  "Магистраль":[(i,i+1) for i in range(1,10)],
  "Кольцо":[(i,i+1) for i in range(1,10)]+[(10,1)],
